@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: libtmux
-  version: "0.69.0"
+  version: "0.70.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 44ec3c985884aed01351a26db10da4ddcec9ef0ff9dfe2fb55fefc597ac76a59
+  sha256: 1496d6253aea98321a99b5e414f378154967a570ffd1f5dc9f1effaa01f782c3
 
 build:
   number: 0
